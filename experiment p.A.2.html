@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Card</title>
+  <style>
+    .box {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 24px;
+      padding: 24px;
+      max-width: 750px;
+      width: 90%;
+      border: 1px solid #333;
+      background-color: #fff;
+    }
+
+    .box img {
+      width: 220px;
+      height: auto;
+      flex-shrink: 0;
+    }
+
+    .details {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .price {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <img src="https://media-ik.croma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/324586_0_0IZxLfBtI.png?updatedAt=1785930833270&tr=w-480" alt="HP 15-fc0837AU AMD Ryzen 7 Laptop" />
+
+    <div class="details">
+      <h1>HP 15-fc0837AU AMD Ryzen 7 Laptop</h1>
+      <p>This is a great laptop for everyday use. It is technologically advanced.</p>
+
+      <div class="price">
+        <del>$1,500</del>
+        <span>&#8377; $1,200</span>
+      </div>
+
+      <div class="actions">
+        <button class="btn">Add to Cart</button>
+        <button class="btn">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
